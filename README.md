@@ -1,6 +1,7 @@
 This repository contains a Streamlit application and supporting resources for breast cancer diagnosis prediction. The repository includes the Streamlit application code and a Jupyter notebook that performs Exploratory Data Analysis (EDA), preprocessing, and Logistic Regression modeling with a training accuracy of 96%.
 ## GUIDE TO BREAST CANCER PREDICTOR STREAMLIT APPLICATION
 This Streamlit application provides an interactive platform to explore and predict breast cancer diagnoses using the Breast Cancer Wisconsin (Diagnostic) Data Set. Below is a detailed guide to the application’s structure and functionality:
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/e10d830a-3082-43d8-9700-986a7f626d83" />
 
 ### 1. INTRODUCTION
 
